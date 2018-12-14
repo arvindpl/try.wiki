@@ -1,0 +1,2 @@
+# Overview
+PolyLogyx data can be forwarded to log management systems (Aggregators) using rsyslog format via TCP. It is then can be used to Search, call REST APIs or take Response actions across multiple Customers. This document describes the design and guidelines for integrating into systems like Splunk, GrayLog or ELK based Aggregator, however it is not limited to only these. Most of these systems provide APIs to write plugins so that out of box integration can done. The following figure shows the data flow:-
